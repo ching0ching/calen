@@ -1,0 +1,21 @@
+{
+  "name": "Tayabas Western Academy Event Calendar",
+  "short_name": "TWA Calendar",
+  "start_url": "/home.html",
+  "display": "standalone",
+  "background_color": "green",
+  "theme_color": "gold",
+  "description": "Calendar Event Offline",
+  "icons": [
+    {
+      "src": "schedule.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "schedule.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ]
+}
